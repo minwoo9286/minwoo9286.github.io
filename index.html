@@ -72,7 +72,9 @@ nav .links a:not([aria-current]):hover{background:rgba(242,238,232,.1)}
 .h-info div:last-child{border:0;margin:0;padding:0}
 .h-info dt{color:var(--hm);font-size:13px}.h-info dd{margin:0;font-weight:500;white-space:nowrap}
 .h-info a{text-decoration:none;border-bottom:1px solid var(--hm)}
-.roles{list-style:none;margin:18px 0 0;padding:16px 0 0;border-top:1px solid var(--hl);display:grid;gap:10px;max-width:560px}
+.bio{margin-top:16px;font-size:16px;line-height:1.6;color:#e6e1d9;max-width:560px}
+.born{display:inline-block;margin-right:10px;padding:2px 10px;border:1px solid var(--hl);border-radius:99px;font-size:13px;font-weight:700;color:var(--hi);vertical-align:1px}
+.roles{list-style:none;margin:14px 0 0;padding:14px 0 0;border-top:1px solid var(--hl);display:grid;gap:10px;max-width:560px}
 .roles li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:12px;align-items:baseline;font-size:15px;line-height:1.5}
 .roles b{font-size:13px;font-weight:700;white-space:nowrap}
 .roles .rb{color:#ff8a76}.roles .rg{color:#5fe0a6}
@@ -109,7 +111,7 @@ body[data-v=home] footer{display:none}
   .motto{font-size:16px;margin-top:10px}.stack-l{display:none}
   .pc{grid-template-columns:96px minmax(0,1fr)}.pc .art{padding:10px}.pc .art svg{max-height:76px}
   .pc span:not(.more){display:none}.pc .more{display:none}.pc .go{width:32px;height:32px;top:12px;right:12px;font-size:14px}.pc .txt{padding:12px 16px;gap:2px}.pc b{font-size:22px}
-  .name-b{--nfs:clamp(46px,12vw,66px)}.roles li{font-size:13.5px}.h-info{font-size:14px}.h-info div{padding-right:12px;margin-right:12px}
+  .name-b{--nfs:clamp(46px,12vw,66px)}.roles li{font-size:13.5px}.bio{font-size:14px;margin-top:10px}.h-info{font-size:14px}.h-info div{padding-right:12px;margin-right:12px}
 }
 @media(max-height:620px) and (min-width:821px){.motto{font-size:17px}.stack-l{display:none}}
 
@@ -246,9 +248,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
         <h1 class="h-name">김민우</h1>
         <p class="h-en">Kim Minwoo</p>
       </div>
+      <p class="bio"><span class="born">2003년생</span>화면부터 서버, 클라우드 배포까지 직접 만들어 본 개발자 김민우입니다.</p>
       <ul class="roles">
-        <li><b class="rb">밥픽</b><span>팀장 · FastAPI 백엔드 · AWS 배포·운영</span></li>
-        <li><b class="rg">골든아워</b><span>React·TypeScript 프론트엔드 · 카카오 지도 연동</span></li>
+        <li><b class="rb">밥픽</b><span>팀장으로 FastAPI 백엔드 API를 만들고, AWS EC2에 배포해 직접 운영했습니다.</span></li>
+        <li><b class="rg">골든아워</b><span>React·TypeScript로 프론트엔드 화면 전체를 만들고, 카카오 지도·길안내를 연동했습니다.</span></li>
       </ul>
     </div>
   </div>
