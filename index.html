@@ -170,6 +170,16 @@ nav .links a:not([aria-current]):hover{background:rgba(242,238,232,.1)}
 .case h3{font-size:18px;margin-bottom:6px}.case p{font-size:15px}
 
 
+/* ownership */
+.own{padding-bottom:0}
+.own .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(20px,4vw,56px);align-items:start;background:var(--card);border-radius:24px;padding:clamp(24px,3.4vw,40px)}
+.own .kicker{color:var(--accent)}
+.own h2{font-size:clamp(26px,3vw,36px)}
+.own h2 small{display:block;font-size:15px;font-weight:500;color:var(--mute);margin-top:10px}
+.own p{font-size:16.5px;line-height:1.8}
+.own .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.own .tags span{background:var(--bg);border:1.5px solid var(--line);border-radius:99px;padding:5px 13px;font-size:14px;font-weight:500;white-space:nowrap}
+@media(max-width:900px){.own .wrap{grid-template-columns:minmax(0,1fr)}}
 /* demo video */
 .demo .wrap{display:grid;gap:22px}
 .demo-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 20px}
@@ -287,6 +297,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     </div>
   </header>
 
+  <section class="band own" id="bab-own">
+    <div class="wrap">
+      <div><p class="kicker">내가 담당한 범위</p><h2>Backend &amp; Infra<small>API · 외부 연동 · AWS</small></h2></div>
+      <div>
+        <p>팀장으로 기능 범위와 일정을 정하고, FastAPI 서버(회원·리뷰·방문 기록·게시판·AI 챗봇·지도 검색 API)를 구현했습니다. EC2·Aurora·S3 구성을 설계해 서버를 직접 배포·운영했고, 연구 내용을 KAICTS 학술대회 논문으로 정리했습니다.</p>
+        <div class="tags"><span>팀장</span><span>FastAPI 백엔드</span><span>OpenRouter · Google Maps 연동</span><span>AWS EC2 · Aurora · S3</span><span>KAICTS 논문</span></div>
+      </div>
+    </div>
+  </section>
+
   <section class="band demo" id="bab-demo">
     <div class="wrap">
       <div class="demo-head"><div><p class="kicker">시연 영상</p><h2>실제로 써보면 이렇게 동작해요</h2></div><p>AI 추천 대화 → 대시보드 → 룰렛 메뉴 설정·돌리기 (1분 18초)</p></div>
@@ -395,6 +415,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       </div>
     </div>
   </header>
+
+  <section class="band own" id="gh-own">
+    <div class="wrap">
+      <div><p class="kicker">내가 담당한 범위</p><h2>Frontend &amp; Infra<small>React · 지도 · 목 데이터 모드</small></h2></div>
+      <div>
+        <p>React·TypeScript·Vite로 응급실 추천, 병원 상세, 길안내, 야간 진료, 시작 화면 등 프론트엔드 전 화면을 구현했습니다. 백엔드 완성 전에도 모든 화면이 동작하도록 목 데이터 모드를 구성했고, 카카오 지도·경로·로드뷰 컴포넌트를 만들었습니다. 백엔드(Spring Boot·DB)는 팀원이 담당했습니다.</p>
+        <div class="tags"><span>React 19 · TypeScript · Vite</span><span>프론트엔드 전 화면</span><span>목 데이터 모드</span><span>카카오 지도 · 경로 · 로드뷰</span></div>
+      </div>
+    </div>
+  </section>
 
   <section class="band demo gh-demo" id="gh-demo">
     <div class="wrap">
